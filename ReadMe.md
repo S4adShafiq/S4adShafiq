@@ -21,7 +21,6 @@ I'm Saad, a freelance mobile and full-stack developer based in Lahore, Pakistan.
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=S4adShafiq&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
-[![](https://komarev.com/ghpvc/?username=S4adShafiq&icon=6&color=4)](https://visitcount.itsvg.in)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
